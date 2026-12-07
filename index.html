@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta name="google-site-verification" content="g5NF-PaxS_txTkQ3A13_SnmnlawoPFwbKhCHby1_eXQ" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arithspire: Tower Knight — Official Game Page</title>
+    <meta
+      name="description"
+      content="Arithspire: Tower Knight is a fantasy math tower puzzle RPG for Android. Conquer towers, master equations, unlock knight skins & mythic strike effects, and climb the global Top-50 leaderboard."
+    />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <style>
+      :root {
+        --bg-deep: #0b1020;
+        --bg-mid: #161836;
+        --card-bg: rgba(20, 26, 52, 0.84);
+        --border: rgba(148, 163, 184, 0.22);
+        --gold: #fbbf24;
+        --gold-soft: #fde68a;
+        --cyan: #38bdf8;
+        --text: #f8fafc;
+        --muted: #cbd5e1;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+        color: var(--text);
+        background:
+          radial-gradient(circle at 20% 10%, rgba(124, 58, 237, 0.32), transparent 46%),
+          radial-gradient(circle at 82% 24%, rgba(56, 189, 248, 0.24), transparent 44%),
+          radial-gradient(circle at 50% 95%, rgba(245, 158, 11, 0.16), transparent 50%),
+          linear-gradient(180deg, var(--bg-mid) 0%, var(--bg-deep) 100%);
+        line-height: 1.6;
+      }
+
+      a {
+        color: var(--cyan);
+      }
+
+      .container {
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 32px 20px 56px;
+      }
+
+      .topbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        margin-bottom: 40px;
+        flex-wrap: wrap;
+      }
+
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        text-decoration: none;
+        color: var(--text);
+        font-weight: 800;
+        font-size: 18px;
+        letter-spacing: 0.4px;
+      }
+
+      .brand img {
+        width: 40px;
+        height: 40px;
+        border-radius: 10px;
+        border: 1.5px solid rgba(251, 191, 36, 0.55);
+      }
+
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        font-size: 14px;
+        font-weight: 600;
+      }
+
+      .nav-links a {
+        color: var(--muted);
+        text-decoration: none;
+      }
+
+      .nav-links a:hover {
+        color: var(--gold-soft);
+      }
+
+      .hero {
+        display: grid;
+        grid-template-columns: 220px 1fr;
+        gap: 32px;
+        align-items: center;
+        padding: 32px;
+        border-radius: 24px;
+        background: var(--card-bg);
+        border: 1.5px solid rgba(251, 191, 36, 0.3);
+        box-shadow: 0 24px 64px rgba(0, 0, 0, 0.48);
+        backdrop-filter: blur(10px);
+      }
+
+      .hero-icon-wrap {
+        position: relative;
+        width: 220px;
+        height: 220px;
+        margin: 0 auto;
+      }
+
+      .hero-icon {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 36px;
+        border: 2.5px solid rgba(251, 191, 36, 0.65);
+        box-shadow: 0 14px 40px rgba(56, 189, 248, 0.25), 0 18px 36px rgba(0, 0, 0, 0.55);
+      }
+
+      .eyebrow {
+        display: inline-block;
+        padding: 4px 12px;
+        border-radius: 999px;
+        background: rgba(56, 189, 248, 0.16);
+        border: 1px solid rgba(56, 189, 248, 0.4);
+        color: #bae6fd;
+        font-size: 12px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.8px;
+        margin-bottom: 10px;
+      }
+
+      h1 {
+        margin: 0 0 12px;
+        font-size: clamp(28px, 4.6vw, 42px);
+        line-height: 1.15;
+        letter-spacing: -0.4px;
+        background: linear-gradient(180deg, #fffbeb 0%, #fde68a 55%, #f59e0b 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      .hero-desc {
+        margin: 0 0 22px;
+        color: var(--muted);
+        font-size: 16px;
+      }
+
+      .cta-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 12px 20px;
+        border-radius: 12px;
+        font-weight: 700;
+        font-size: 14.5px;
+        text-decoration: none;
+        transition: transform 0.15s ease, filter 0.15s ease;
+      }
+
+      .btn:hover {
+        transform: translateY(-1px);
+        filter: brightness(1.06);
+      }
+
+      .btn-primary {
+        background: linear-gradient(180deg, #fbbf24 0%, #d97706 100%);
+        color: #1e1306;
+        box-shadow: 0 8px 20px rgba(217, 119, 6, 0.35);
+      }
+
+      .btn-secondary {
+        background: rgba(30, 41, 59, 0.9);
+        color: var(--text);
+        border: 1.5px solid var(--border);
+      }
+
+      .section-title {
+        margin: 44px 0 18px;
+        font-size: 22px;
+        color: var(--gold-soft);
+      }
+
+      .features {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 16px;
+      }
+
+      .feature-card {
+        padding: 20px;
+        border-radius: 16px;
+        background: var(--card-bg);
+        border: 1px solid var(--border);
+      }
+
+      .feature-icon {
+        font-size: 24px;
+        margin-bottom: 8px;
+      }
+
+      .feature-card h3 {
+        margin: 0 0 6px;
+        font-size: 16.5px;
+        color: var(--text);
+      }
+
+      .feature-card p {
+        margin: 0;
+        font-size: 14px;
+        color: var(--muted);
+      }
+
+      .support-card {
+        margin-top: 32px;
+        padding: 24px;
+        border-radius: 18px;
+        background: rgba(15, 23, 42, 0.8);
+        border: 1px solid rgba(56, 189, 248, 0.28);
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+      }
+
+      .support-card h2 {
+        margin: 0 0 4px;
+        font-size: 19px;
+      }
+
+      .support-card p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 14.5px;
+      }
+
+      footer {
+        margin-top: 44px;
+        padding-top: 22px;
+        border-top: 1px solid var(--border);
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        font-size: 13.5px;
+        color: #94a3b8;
+      }
+
+      footer a {
+        color: var(--gold-soft);
+        font-weight: 600;
+        text-decoration: none;
+      }
+
+      footer a:hover {
+        text-decoration: underline;
+      }
+
+      @media (max-width: 720px) {
+        .hero {
+          grid-template-columns: 1fr;
+          text-align: center;
+          padding: 24px 18px;
+        }
+        .hero-icon-wrap {
+          width: 170px;
+          height: 170px;
+        }
+        .cta-row {
+          justify-content: center;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="container">
+      <header class="topbar">
+        <a class="brand" href="/">
+          <img src="/app_icon.png" alt="Arithspire: Tower Knight icon" />
+          <span>Arithspire: Tower Knight</span>
+        </a>
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#features">Features</a>
+          <a href="#support">Support</a>
+          <a href="/privacy">Privacy Policy</a>
+        </nav>
+      </header>
+
+      <section class="hero">
+        <div class="hero-icon-wrap">
+          <img class="hero-icon" src="/app_icon.png" alt="Arithspire: Tower Knight App Icon" />
+        </div>
+        <div>
+          <span class="eyebrow">Android Math Tower RPG</span>
+          <h1>Arithspire: Tower Knight</h1>
+          <p class="hero-desc">
+            Climb ancient runic towers, outsmart monsters through sharp mental math, absorb their power,
+            and defeat towering Dragon Bosses. Progress from simple numbers through equations, derivatives,
+            and integrals while collecting legendary gear, mythic strike effects, and climbing the global Top-50 leaderboard.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#support">Coming to Google Play</a>
+            <a class="btn btn-secondary" href="/privacy">Privacy Policy</a>
+          </div>
+        </div>
+      </section>
+
+      <h2 class="section-title" id="features">Game Highlights</h2>
+      <section class="features">
+        <article class="feature-card">
+          <div class="feature-icon">⚔️</div>
+          <h3>Tactical Tower Puzzles</h3>
+          <p>
+            Every tower follows a strict solvable chain: strike enemies weaker than your Knight to grow stronger
+            and clear every floor up to the final Dragon Boss.
+          </p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">🧮</div>
+          <h3>6 Mathematical Epochs</h3>
+          <p>
+            Advance across 1,000+ Story Campaign levels — from integers and arithmetic to linear equations,
+            derivatives, and definite integrals — or relax in endless Free Run.
+          </p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">🛡️</div>
+          <h3>Perks, Gear &amp; Mythic VFX</h3>
+          <p>
+            Unlock Vulnerability, Shield, and Rage perks as you advance, upgrade passive skills, and customize
+            your Knight with 6 equipment &amp; appearance slots.
+          </p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">🏆</div>
+          <h3>Cloud Save &amp; Global Top-50</h3>
+          <p>
+            Link your Google or Email account to protect your progress in the cloud and compete on the live
+            Story and Free Run leaderboards.
+          </p>
+        </article>
+      </section>
+
+      <section class="support-card" id="support">
+        <div>
+          <h2>Support &amp; Developer Contact</h2>
+          <p>
+            Need help with your account, cloud saves, purchases, or data deletion? Reach out anytime at
+            <a href="mailto:haodmir@gmail.com">haodmir@gmail.com</a>.
+          </p>
+        </div>
+        <a class="btn btn-secondary" href="mailto:haodmir@gmail.com">Contact Support</a>
+      </section>
+
+      <footer>
+        <span>© 2026 Arithspire: Tower Knight. All rights reserved.</span>
+        <span>
+          <a href="/privacy">Privacy Policy</a> ·
+          <a href="mailto:haodmir@gmail.com">haodmir@gmail.com</a>
+        </span>
+      </footer>
+    </main>
+  </body>
+</html>
